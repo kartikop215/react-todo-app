@@ -13,9 +13,3 @@ A simple Todo List application built using **React** and **Vite**.
 - Vite
 - JavaScript
 - CSS
-
-## 📦 Installation & Setup
-
-1. Clone the repository:
-```bash
-git clone https://github.com/yourusername/react-todo-app.git
